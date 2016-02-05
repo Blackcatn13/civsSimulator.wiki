@@ -1,4 +1,4 @@
 Welcome to the civsSimulator wiki!
 
 
-* Configuration file
+* [[Configuration file | Configuration-File]]
