@@ -2,3 +2,20 @@
 
 This page will explain the values in the configuration file.
 
+The file contains to main entries the **General** and the **Tribes**, the **General** entry holds all the default values for all the parameters defined. The **Tribes** entry holds the different custom tribes.
+
+## Parameters
+* **Biomes-prosperity-per-activity**: this entry holds the prosperity factor of every biome that defines the WorldEngine. This values are replicated for each activity defined in the simulation.
+* **Unhospital-biomes**: this are the biomes that will be skipped when searching for a valid position in the map to place the tribe.
+* **Max-initial-population**: this are the maximum values that a new created tribe can have of every type of person.
+* **Start-activities**: this are the starting activities that every tribe will have.
+* **Max-population-for-activity**: this defines the maximum population a tribe can have with his developed activities.
+* **Crowding-for-activity**: this defines how more people can the tribe support with the current activity.
+* **Mortality-rates**: this defines the different mortality rates for the different types of person.
+* **Grown-rates**: this defines the values to grown the people, the **men-women** is the relation of a child growing men or women (1.0 all men, 0.0 all women), the **old-men** and **old-women** are the probability of a young to grown old.
+
+## Tribes
+The **Tribes** is an array of the different tribes the simulation could have, every tribe has his **Name**.
+Each new tribe can redefine any value from the default values, if a value is not specified the default is taken.
+
+
