@@ -15,6 +15,7 @@ The file contains to main entries the **General** and the **Tribes**, the **Gene
 * **Grown-rates**: this defines the values to grown the people, the **men-women** is the relation of a child growing men or women (1.0 all men, 0.0 all women), the **old-men** and **old-women** are the probability of a young to grown old.
 * **Events**: this is a list of all the events a tribe will check every turn. The values are the function names of the events in the Events module. They are executed with the **group** and **world** as parameters.
 * **Migration-radius**: this is the radius a tribe will check for a better position if the event migrate triggers.
+* **Migration-rate**: this is a list with the probability of migrate depending the current tribe culture.
 
 ## Tribes
 The **Tribes** is an array of the different tribes the simulation could have, every tribe has his **Name**.
