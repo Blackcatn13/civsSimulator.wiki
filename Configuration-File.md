@@ -18,7 +18,16 @@ The file contains to main entries the **General** and the **Tribes**, the **Gene
 * **Migration-rate**: this is a list with the probability of migrate depending the current tribe culture.
 
 ## Tribes
-The **Tribes** is an array of the different tribes the simulation could have, every tribe has his **Name**.
+The **Tribes** is an array of the different tribes the simulation could have, every tribe has his **Type**.
+A tribe must define the following values:
+* **Name**: this is the name of the function that will give a name to the new tribes of this type.
+* **Name-rules**: is a dictionary with the information to randomly generate the names for this tribe. It contains:
+  * **vowels**: a list of which letters had to be considered vowels.
+  * **consonants**: a list of which letters had to be considered consonants.
+  * **syllables**: a list with the syllables that will be used to generate the names (This will follow the rules defined in the NameGenerator).
+  * **max-syllables**: the maximum number of syllables a generated name must have (the minimum is 1).
+
 Each new tribe can redefine any value from the default values, if a value is not specified the default is taken.
+
 
 
